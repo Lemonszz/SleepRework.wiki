@@ -1,5 +1,5 @@
 # Sleep Rework  
-[**-Home-**](https://github.com/Lemonszz/SleepRework/wiki/) | [Mechanics]() | [Configuration]()
+[**-Home-**](https://github.com/Lemonszz/SleepRework/wiki/) | [Mechanics](https://github.com/Lemonszz/SleepRework/wiki/Mechanics) | [Configuration](https://github.com/Lemonszz/SleepRework/wiki/Configuration)
 
 ## What  
 Sleep Rework is a mod designed do solve some issues I had with the Minecraft sleep system:
