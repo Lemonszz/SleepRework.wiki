@@ -11,6 +11,6 @@
 ## Client
 
 ## Player
-### Wake Up Effects
+#### Wake Up Effects
 
 ## Phantom
