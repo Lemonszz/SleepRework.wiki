@@ -9,6 +9,17 @@ Sleep Rework is a mod designed do solve some issues I had with the Minecraft sle
 
 I know some people may disagree, so this mod may not be for you, but it is fairly [configurable](https://github.com/Lemonszz/SleepRework/wiki/Configuration) so you may be able to tweak it to your liking.
 
+## Requirements
+**Fabric Requires:**  [Fabric API](https://modrinth.com/mod/fabric-api), [Architectury API](https://modrinth.com/mod/architectury-api)  
+**Forge Requires:**  [Architectury API](https://modrinth.com/mod/architectury-api)
+
+## Community  
+Come [join our Discord Server](https://discord.gg/D5bNnw7), if you have any questions, comment or suggestions. We love to see what people are doing with our mods.
+
+## Bug Reporting  
+Please report any bugs or issues[in our Discord](https://discord.gg/D5bNnw7) or on our [Github Repository](https://github.com/Lemonszz/SleepRework/issues).  
+
+
 ## TL:DR  
 If you don't want to read the [mechanics](https://github.com/Lemonszz/SleepRework/wiki/Mechanics) page, here's the quick rundown:  
 - The player can not sleep until they reach 100% tiredness.  
