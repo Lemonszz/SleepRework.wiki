@@ -61,7 +61,28 @@ The default config file looks like this:
 `show_tutorial` - If the tutorial should be shown when the Tiredness icon is hovered. This value will automatically be set to false once the player interacts with the icon. It's suggested that mod pack developers leave this as `true`  
 `icon_x`, `icon_y` - The position of the Tiredness icon within the Player's inventory, with 0, 0 being the top left corner.
 
-## Player
-#### Wake Up Effects
+## Player  
+`tiredness_increase_per_minute` - The amount of tiredness that will be added to each player per minute  
+`min_sleep_level` - The minimum amount of tiredness needed to sleep  
+`max_tiredness` - The maximum level of tiredness a player can have  
+`sleep_timeout` - How long (in ticks) before the player is considered to have slept (see [Sleep Timeout](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#sleep-timeout))
+`wake_up_effects` - A list of effects to apply to the player when they wake up. See [Mob Effect Spec]() below.
 
-## Phantom
+## Phantom  
+`tiredness_phantoms` - If being tired should spawn phantoms  
+`phantom_spawn_tiredness` - Tiredness level required to start spawning phantoms
+
+## Mob Effect Spec  
+Mob Effects are added to the player when successfully waking up.
+
+**Required:**
+`effect` - an ID for the potion effect eg: `minecraft:regeneration`, `minecraft:fire_resistance`, `sleeprework:liveliness`  
+`duration" - The duration of the effect (in ticks)  
+
+**Optional**:
+`amplifier` - Default 0, The potion level (starting at 0)  
+`ambient` - Default false, if the effect is considered ambient. (Ambient effect particles are less visible)  
+`visible` - Default true, if the effect is visible to the player  
+`show_icon` - Default true, if the icon is shown
+
+
