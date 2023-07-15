@@ -85,4 +85,27 @@ Mob Effects are added to the player when successfully waking up.
 `visible` - Default true, if the effect is visible to the player  
 `show_icon` - Default true, if the icon is shown
 
+#### Examples:
 
+```json
+    "wake_up_effects": [
+      {
+        "ambient": true,
+        "effect": "minecraft:regeneration",
+        "duration": 100,
+        "amplifier": 1
+      },
+      {
+        "effect": "minecraft:poison",
+        "duration": 40
+      },
+      {
+        "effect": "minecraft:speed",
+        "duration": 100,
+        "amplifier": 10,
+        "ambient": true,
+        "visible": false,
+        "show_icon": false
+      }
+    ],
+```
