@@ -2,13 +2,64 @@
 
 [Home](https://github.com/Lemonszz/SleepRework/wiki/) | [Mechanics](https://github.com/Lemonszz/SleepRework/wiki/Mechanics) | [**-Configuration-**](https://github.com/Lemonszz/SleepRework/wiki/Configuration)  
 
-## Overview
+## Overview  
+The Sleep Rework config file can be found at `[MC Installation]/config/sleeprework.json` after running the game with Sleep Rework installed.  
+a `.json` file can be edited with any text editing software (Notepad++, Notepad, Visual Studio Code, etc).  
+
+Deleting the file will regenerate the default config on next run.  
+The default config file looks like this:
+```json
+{
+  "potion": {
+    "liveliness_tiredness_modifier": 0.5,
+    "drowsiness_tiredness_modifier": 2.0
+  },
+  "server": {
+    "respect_insomnia_game_rule": true
+  },
+  "client": {
+    "color_3": 15430708,
+    "color_4": 15412525,
+    "do_recolor": true,
+    "show_tutorial": true,
+    "icon_x": 80,
+    "icon_y": 10,
+    "color_1": 16777215,
+    "color_2": 16768256
+  },
+  "player": {
+    "min_sleep_level": 1.0,
+    "sleep_timeout": 400,
+    "wake_up_effects": [
+      {
+        "ambient": true,
+        "effect": "minecraft:regeneration",
+        "duration": 100,
+        "amplifier": 1
+      }
+    ],
+    "tiredness_increase_per_minute": 0.025,
+    "max_tiredness": 5.0
+  },
+  "phantom": {
+    "tiredness_phantoms": true,
+    "phantom_spawn_tiredness": 3.0
+  }
+}
+```
 
 ## Potion  
+`liveliness_tiredness_modifier` - This is the Tiredness modifier for the [Liveliness Potion](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#liveliness)
+`drowsiness_tiredness_modifier` - This is the Tiredness modifier for the [Drowsiness Potion](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#drowsiness)
 
-## Server
+## Server  
+`respect_insomnia_game_rule` - This is if Sleep Rework should respect the `doInsomnia` vanilla Game Rule
 
 ## Client
+`color_1`, `color_2`, `color_3`, `color_4` - These are the colors that the Tiredness icon will fade between on specific tiredness values. They are the decimal format of Hex colors. Use a convertor such as [this](https://www.rapidtables.com/convert/number/hex-to-decimal.html) to help you.  
+`do_recolor` - If the Tiredness icon will fade between colors  
+`show_tutorial` - If the tutorial should be shown when the Tiredness icon is hovered. This value will automatically be set to false once the player interacts with the icon. It's suggested that mod pack developers leave this as `true`  
+`icon_x`, `icon_y` - The position of the Tiredness icon within the Player's inventory, with 0, 0 being the top left corner.
 
 ## Player
 #### Wake Up Effects
