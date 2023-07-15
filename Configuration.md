@@ -6,13 +6,16 @@
 The Sleep Rework config file can be found at `[MC Installation]/config/sleeprework.json` after running the game with Sleep Rework installed.  
 a `.json` file can be edited with any text editing software (Notepad++, Notepad, Visual Studio Code, etc).  
 
-Deleting the file will regenerate the default config on next run.  
+Deleting the file will regenerate the default config on next run. 
+Any missing keys will be regenerated on the next run.  
+
 The default config file looks like this:
 ```json
 {
   "potion": {
     "liveliness_tiredness_modifier": 0.5,
-    "drowsiness_tiredness_modifier": 2.0
+    "drowsiness_tiredness_modifier": 2.0,
+    "liveliness_brewing_item": "minecraft:honeycomb"
   },
   "server": {
     "respect_insomnia_game_rule": true
@@ -21,7 +24,7 @@ The default config file looks like this:
     "color_3": 15430708,
     "color_4": 15412525,
     "do_recolor": true,
-    "show_tutorial": true,
+    "show_tutorial": false,
     "icon_x": 80,
     "icon_y": 10,
     "color_1": 16777215,
@@ -43,14 +46,17 @@ The default config file looks like this:
   },
   "phantom": {
     "tiredness_phantoms": true,
-    "phantom_spawn_tiredness": 3.0
+    "phantom_spawn_tiredness": 3.0,
+    "spawn_required_sky_darken": 5,
+    "disable_vanilla_phantom_spawner": true
   }
 }
 ```
 
 ## Potion  
 `liveliness_tiredness_modifier` - This is the Tiredness modifier for the [Liveliness Potion](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#liveliness)
-`drowsiness_tiredness_modifier` - This is the Tiredness modifier for the [Drowsiness Potion](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#drowsiness)
+`drowsiness_tiredness_modifier` - This is the Tiredness modifier for the [Drowsiness Potion](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#drowsiness)  
+`liveliness_brewing_item` - The item required to brew Liveliness Potions
 
 ## Server  
 `respect_insomnia_game_rule` - This is if Sleep Rework should respect the `doInsomnia` vanilla Game Rule
@@ -70,7 +76,9 @@ The default config file looks like this:
 
 ## Phantom  
 `tiredness_phantoms` - If being tired should spawn phantoms  
-`phantom_spawn_tiredness` - Tiredness level required to start spawning phantoms
+`phantom_spawn_tiredness` - Tiredness level required to start spawning phantoms  
+`disable_vanilla_phantom_spawner` - If the vanilla phantom spawner should still run (Recommended to disable `tiredness_phantoms`if this is false)  
+`spawn_required_sky_darken` - How dark the sky needs to be to spawn phantoms
 
 ## Mob Effect Spec  
 Mob Effects are added to the player when successfully waking up.
