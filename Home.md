@@ -17,7 +17,7 @@ I know some people may disagree, so this mod may not be for you, but it is fairl
 Come [join our Discord Server](https://discord.gg/D5bNnw7), if you have any questions, comment or suggestions. We love to see what people are doing with our mods.
 
 ## Bug Reporting  
-Please report any bugs or issues[in our Discord](https://discord.gg/D5bNnw7) or on our [Github Repository](https://github.com/Lemonszz/SleepRework/issues).  
+Please report any bugs or issues [in our Discord](https://discord.gg/D5bNnw7) or on our [Github Repository](https://github.com/Lemonszz/SleepRework/issues).  
 
 
 ## TL:DR  
