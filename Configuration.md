@@ -66,7 +66,7 @@ The default config file looks like this:
 `min_sleep_level` - The minimum amount of tiredness needed to sleep  
 `max_tiredness` - The maximum level of tiredness a player can have  
 `sleep_timeout` - How long (in ticks) before the player is considered to have slept (see [Sleep Timeout](https://github.com/Lemonszz/SleepRework/wiki/Mechanics#sleep-timeout))
-`wake_up_effects` - A list of effects to apply to the player when they wake up. See [Mob Effect Spec]() below.
+`wake_up_effects` - A list of effects to apply to the player when they wake up. See [Mob Effect Spec](https://github.com/Lemonszz/SleepRework/wiki/Configuration#mob-effect-spec) below.
 
 ## Phantom  
 `tiredness_phantoms` - If being tired should spawn phantoms  
@@ -77,7 +77,7 @@ Mob Effects are added to the player when successfully waking up.
 
 **Required:**
 `effect` - an ID for the potion effect eg: `minecraft:regeneration`, `minecraft:fire_resistance`, `sleeprework:liveliness`  
-`duration" - The duration of the effect (in ticks)  
+`duration` - The duration of the effect (in ticks)  
 
 **Optional**:
 `amplifier` - Default 0, The potion level (starting at 0)  
