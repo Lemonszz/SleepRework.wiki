@@ -7,6 +7,8 @@ Sleep Rework is a mod designed do solve some issues I had with the Minecraft sle
 - Sleep is always available to the player, allowing them to avoid night, thus avoiding all potential challenge    
 - Sleep is almost required due to Phantoms  
 
+See the [Mechanics](https://github.com/Lemonszz/SleepRework/wiki/Mechanics) page or the TL:DR at the bottom of this page for how we solved these issues.
+
 I know some people may disagree, so this mod may not be for you, but it is fairly [configurable](https://github.com/Lemonszz/SleepRework/wiki/Configuration) so you may be able to tweak it to your liking.
 
 ## Requirements
